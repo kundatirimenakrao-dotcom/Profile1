@@ -2,136 +2,116 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
 
     <style>
         body{
-            font-family: Arial, sans-serif;
-            background:#f4f4f4;
             margin:0;
-            padding:20px;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(135deg,#4facfe,#00f2fe);
         }
 
-        .container{
-            width:80%;
-            margin:auto;
-            background:white;
-            padding:20px;
-            border-radius:10px;
-            box-shadow:0 0 10px gray;
+        .profile{
+            width:350px;
+            margin:60px auto;
+            background:#fff;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+            text-align:center;
+            padding:25px;
         }
 
-        h1,h2{
-            color:#0b5ed7;
+        .profile img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            border:4px solid #4facfe;
         }
 
-        hr{
-            margin:20px 0;
+        h1{
+            color:#333;
+            margin:15px 0 5px;
         }
 
-        input,textarea{
+        h3{
+            color:#666;
+            margin-top:0;
+        }
+
+        p{
+            color:#555;
+            line-height:1.6;
+        }
+
+        table{
             width:100%;
-            padding:10px;
-            margin:10px 0;
-            border:1px solid #ccc;
-            border-radius:5px;
+            margin-top:20px;
         }
 
-        button{
-            background:#0b5ed7;
-            color:white;
-            border:none;
+        td{
+            padding:8px;
+            text-align:left;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
             padding:10px 20px;
+            background:#4facfe;
+            color:white;
+            text-decoration:none;
             border-radius:5px;
-            cursor:pointer;
         }
 
-        button:hover{
-            background:#084298;
+        .btn:hover{
+            background:#0077cc;
         }
     </style>
-
 </head>
-
 <body>
 
-<div class="container">
+<div class="profile">
 
-    <center>
-        <h1>Kundatiri Menak Rao</h1>
-        <p>B.Tech (CSE)</p>
-        <p>Email: kundatirimenakrao@gmail.com</p>
-        <p>Location: Hyderabad, India</p>
-    </center>
 
-    <hr>
 
-    <h2>Career Objective</h2>
+    <h1>Menaka Rao</h1>
+    <h3>Student</h3>
 
     <p>
-        To obtain a challenging position where I can apply my technical
-        skills in Embedded Systems, IoT, and Web Development while
-        continuously learning and contributing to the organization.
+        Hello! I am Menaka Rao. I am interested in Web Development,
+        IoT, Programming, and Embedded Systems. I enjoy learning
+        new technologies and building creative projects.
     </p>
 
-    <hr>
+    <table>
+        <tr>
+            <td><b>Name</b></td>
+            <td>Menaka Rao</td>
+        </tr>
 
-    <h2>Education</h2>
+        <tr>
+            <td><b>Education</b></td>
+            <td>B.Tech Student</td>
+        </tr>
 
-    <ul>
-        <li><b>B.Tech (CSE)</b> - KL University (2025-2029)</li>
-    </ul>
+        <tr>
+            <td><b>Skills</b></td>
+            <td>HTML, CSS, Java, Python, C</td>
+        </tr>
 
-    <hr>
+        <tr>
+            <td><b>Hobbies</b></td>
+            <td>Coding, Reading, Gaming</td>
+        </tr>
 
-    <h2>Skills</h2>
+        <tr>
+            <td><b>Email</b></td>
+            <td>menakrao@gmail.com</td>
+        </tr>
+    </table>
 
-    <ul>
-        <li>C Programming</li>
-        <li>Python</li>
-        <li>HTML & CSS</li>
-        <li>Arduino</li>
-        <li>ESP32</li>
-        <li>STM32</li>
-        <li>Git & GitHub</li>
-    </ul>
-
-    <hr>
-
-    <h2>Projects</h2>
-
-    <ul>
-        <li>IoT Smart Energy and Security System</li>
-        <li>Arduino LCD Dino Game</li>
-    </ul>
-
-    <hr>
-
-    <h2>Internship</h2>
-
-    <p>
-        Completed Skill Identification & Development Internship by
-        conducting surveys, preparing reports, and creating presentations.
-    </p>
-
-    <hr>
-
-    <h2>Enquiry Form</h2>
-
-    <form>
-
-        <label><b>Name</b></label>
-        <input type="text" placeholder="Enter your name" required>
-
-        <label><b>Email</b></label>
-        <input type="email" placeholder="Enter your email" required>
-
-        <label><b>Message</b></label>
-        <textarea rows="5" placeholder="Enter your message" required></textarea>
-
-        <button type="submit">Submit</button>
-
-    </form>
+    <a href="#" class="btn">Contact Me</a>
 
 </div>
 
